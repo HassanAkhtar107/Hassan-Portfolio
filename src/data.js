@@ -151,7 +151,7 @@ export const projects = [
     image: "/images/Nutribot.avif",
     technologies: ["React Native", "Firebase", "Vision Camera", "AI Integrations"],
     codeLink: "#",
-    demoLink: "#",
+    demoLink: "https://nutribot-app.netlify.app/",
     contribution: [
       "Built this project completely from scratch — concept to finished product.",
       "Integrated Vision Camera for real-time food identification using the device camera.",
