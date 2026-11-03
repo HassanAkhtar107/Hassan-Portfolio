@@ -1,7 +1,6 @@
 "use client";
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Sun } from 'lucide-react';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -35,9 +34,6 @@ const Navbar = () => {
               {link.name}
             </Link>
           ))}
-          <button style={{ background: 'none', border: 'none', color: 'var(--secondary)', cursor: 'pointer', display: 'flex', alignItems: 'center' }}>
-            <Sun size={18} />
-          </button>
         </div>
       </div>
     </nav>

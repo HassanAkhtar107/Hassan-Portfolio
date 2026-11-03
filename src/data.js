@@ -1,9 +1,8 @@
 export const personalInfo = {
   name: "Muhammad Hassan Akhtar",
   title: "Full-Stack Developer",
-  description: "Software Engineer crafting digital experiences with 2+ year of expertise.",
-  description1: "Specializing in full-stack web & app development, DevOps practices, and scalable solutions that drive business growth.",
-  location: "Lahore, Pakistan",
+  description: "I build scalable digital products that solve real-world problems.",
+  description1: "Experienced in React.js, Next.js, React Native, Python, and Django, developing end-to-end solutions from intuitive frontend interfaces to robust backend systems.", location: "Lahore, Pakistan",
   email: "m.hassanakhtar107@gmail.com",
   phone: "+92-303-4400107",
   linkedin: "https://www.linkedin.com/in/muhammad-hassanakhtar/",

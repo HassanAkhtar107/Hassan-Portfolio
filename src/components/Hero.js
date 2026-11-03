@@ -12,9 +12,9 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <p style={{ fontSize: '50px' }}>Hello, I'm {personalInfo.name} <br /></p>
+          <p style={{ fontSize: '40px', marginTop: "30px" }}>I'm {personalInfo.title} <br /></p>
           <br />
-          <p className="text-secondary" style={{ marginBottom: '10px', maxWidth: '480px', fontSize: '20px', lineHeight: '1.5' }}>{personalInfo.description}</p>
+          <p className="text-secondary" style={{ marginBottom: '10px', maxWidth: '480px', fontSize: '16px', lineHeight: '1.5' }}>{personalInfo.description}</p>
           <p className="text-secondary" style={{ marginBottom: '40px', maxWidth: '480px', fontSize: '16px', lineHeight: '1.5' }}>{personalInfo.description1}</p>
 
           <div style={{ display: 'flex', gap: '16px', marginBottom: '48px' }}>
@@ -35,6 +35,8 @@ const Hero = () => {
               <a
                 key={i}
                 href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 style={{
                   width: '35px',
                   height: '35px',
